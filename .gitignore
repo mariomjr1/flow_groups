@@ -1,0 +1,17 @@
+# Subject data and pipeline outputs
+data/*/
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+
+# macOS
+.DS_Store
+
+# Temp files
+*.json~
+*.tmp

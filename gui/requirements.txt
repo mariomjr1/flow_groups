@@ -1,0 +1,5 @@
+# Python 3.9+ required
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+Pillow>=9.0       # optional but recommended: enables inline plot display in GUI
