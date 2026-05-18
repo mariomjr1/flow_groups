@@ -274,7 +274,6 @@ def _find_task_folder(sub_folder, task):
         os.path.join(sub_folder, f"csf_output_{task}"),
         os.path.join(sub_folder, f"csf_output_{tag}"),
         os.path.join(sub_folder, f"task-{task}_csf_output"),
-        os.path.join(sub_folder, "csf_output"),   # single-task fallback
     ]
     for c in candidates:
         if os.path.isdir(c):
